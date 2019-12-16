@@ -48,7 +48,8 @@ cd ~
 git clone https://github.com/jetsonhacksnano/installLibrealsense.git
 cd installLibrealsense
 ```
-Select librealsense version by `vim installLibrealsense.sh`, modify the line `LIBREALSENSE_VERSION=v2.31.0` to any version you would like to install. **Remember to do same thing to `patchUbuntu.sh`.** >We are currently running with v2.29.0. 
+Select librealsense version by `vim installLibrealsense.sh`, modify the line `LIBREALSENSE_VERSION=v2.31.0` to any version you would like to install. **Remember to do same thing to `patchUbuntu.sh`.** 
+> We are currently running with v2.29.0. 
 ```console
 ./installLibrealsense.sh
 ./patchUbuntu.sh
